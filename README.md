@@ -1,2 +1,2 @@
 # Nepal-flood-awareness
-Nepal flood awareness html project
+Nepal flood awareness html.project
